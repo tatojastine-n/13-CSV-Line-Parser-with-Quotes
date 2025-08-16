@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\bin\Debug\CSV Line Parser with Quotes.exe.config
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\bin\Debug\CSV Line Parser with Quotes.exe
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\bin\Debug\CSV Line Parser with Quotes.pdb
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\obj\Debug\CSV Line Parser with Quotes.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\obj\Debug\CSV Line Parser with Quotes.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\obj\Debug\CSV Line Parser with Quotes.exe
+C:\Users\HP\source\repos\CSV Line Parser with Quotes\obj\Debug\CSV Line Parser with Quotes.pdb
